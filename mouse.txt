@@ -1,0 +1,10 @@
+1, ULX Guardian, Finalmouse, PAW-3395, 49, Symmetrical
+2, Atlantis OG, Lamzu, PAW-3395, 55, Symmetrical
+3, Superlight 2, Logitech, HERO-2, 60, Symmetrical
+4, Viper V3 Pro, Razer, PAW-3950, 54, Symmetrical
+5, Zaopin Z1 Pro, Zaopin, PAW-3395, 47, Symmetrical
+6, Model O Pro, Glorious, BAMF-2, 57, Symmetrical
+7, Starlight Pro, Finalmouse, PAW-3360, 42, Symmetrical
+8, Ninjutso Sora V2, Ninjutso, PAW-3395, 45, Symmetrical
+9, Pulsar X2V2, Pulsar, PAW-3395, 52, Symmetrical
+10, Endgame XM2we, Endgame Gear, PAW-3370, 63, Ergonomic

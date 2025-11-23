@@ -1,0 +1,10 @@
+1, TenZ, Tyson Ngo, Canada, Sentinels, Duelist
+2, m0NESY, Ilya Osipov, Russia, G2 Esports, AWPer
+3, Derke, Nikita Sirmitev, Finland, Fnatic, Duelist
+4, yay, Jaccob Whiteaker, USA, Disguised, Sentinel
+5, aspas, Erick Santos, Brazil, LOUD, Duelist
+6, s1mple, Oleksandr Kostyliev, Ukraine, Natus Vincere, AWPer
+7, Chronicle, Timofey Khromov, Russia, Fnatic, Flex
+8, huanfeng, Tang Huan-Feng, China, Bilibili Gaming, Rifler
+9, Boostio, Kelden Pupello, USA, Evil Geniuses, IGL
+10, Leo, Leo Jannesson, Sweden, Fnatic, Initiator
